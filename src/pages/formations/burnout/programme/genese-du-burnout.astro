@@ -5,6 +5,9 @@ import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
+const title = "Module 1 : Genèse du Burnout | Atelier TCC à Binche | StressAction";
+const description = "Comprenez la genèse du burnout (courbe de Selye, épuisement vs dépression) dans cet atelier TCC à Binche, près de La Louvière. Remboursement INAMI.";
+
 const pointsCles = [
   {
     titre: "La courbe de Selye (SGA)",
@@ -26,8 +29,8 @@ const pointsCles = [
 ---
 
 <Master 
-  title="Module 1 : Genèse, symptômes et idées reçues sur le Burnout | StressAction"
-  description="Démystifiez le burnout grâce à la physiologie et aux TCC : courbe de Selye, syndrome d'adaptation, effet grenouille et différenciation clinique."
+  title={title}
+  description={description}
   image={heroBurnoutImg.src}
 >
   <main class="main">

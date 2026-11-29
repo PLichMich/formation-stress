@@ -8,9 +8,12 @@ import CourseCatalog from '../components/landing/CourseCatalog.astro'; // Nouvel
 import TeamPreview from '../components/landing/TeamPreview.astro'; 
 import CallToAction from '../components/landing/CallToAction.astro'; 
 import WaitlistModal from '../components/WaitlistModal.astro';
+
+const title = "StressAction | Ateliers de psychologie TCC à Binche (Burnout & Stress)";
+const description = "Ateliers de gestion du stress et du burnout par des psychologues TCC à Binche (région de La Louvière). Parcours en 5 modules éligibles au remboursement INAMI.";
 ---
 
-<Master title="StressAction | Expertise en gestion du stress et TCC">
+<Master title={title} description={description}>
   
   <main class="main">
 

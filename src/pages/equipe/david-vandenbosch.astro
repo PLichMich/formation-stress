@@ -2,9 +2,12 @@
 import Master from '../../layouts/Master.astro';
 import { Image } from 'astro:assets';
 import davidImg from '../../assets/img/team/david-vandenbosch.jpg';
+
+const title = "David Vandenbosch | Psychologue ACT, TCC & Burnout | StressAction Binche";
+const description = "David Vandenbosch, psychologue clinicien expert en thérapie ACT, pleine conscience, gestion du stress et burnout, intervenant chez StressAction à Binche.";
 ---
 
-<Master title="David Vandenbosch - Expert ACT & TCC | StressAction">
+<Master title={title} description={description}>
   <main class="main" style="margin-top: 100px;">
 
 <section class="profile-header section">

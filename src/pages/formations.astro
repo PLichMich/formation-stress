@@ -8,9 +8,12 @@ import michaelImg from '../assets/img/team/michael-plichart.jpg';
 import celineImg from '../assets/img/team/celine-mahieu.jpg';
 
 const optimizedFormationsBg = await getImage({ src: formationsBgImg });
+
+const title = "Nos Ateliers TCC : Gestion du Stress & Burnout à Binche | StressAction";
+const description = "Découvrez nos ateliers collectifs de gestion du stress et du burnout à Binche, près de La Louvière. Encadrés par des psychologues TCC et conventionnés INAMI.";
 ---
 
-<Master title="Nos Formations | StressAction">
+<Master title={title} description={description}>
 
   <div class="page-title dark-background" style={`background-image: url('${optimizedFormationsBg.src}'); background-size: cover; background-position: center; padding: 120px 0 80px 0; position: relative;`}>
     <div class="container text-center" style="position: relative; z-index: 2;">

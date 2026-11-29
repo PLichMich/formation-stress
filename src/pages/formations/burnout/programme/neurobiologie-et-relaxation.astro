@@ -5,6 +5,9 @@ import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
+const title = "Module 4 : Neurobiologie & Relaxation | Atelier Burnout TCC à Binche";
+const description = "Apaisez votre système nerveux face au burnout : cohérence cardiaque et relaxation Jacobson avec un psychologue TCC à Binche, près de La Louvière (INAMI).";
+
 const pointsCles = [
   {
     titre: "Amygdale vs Préfrontal",
@@ -26,8 +29,8 @@ const pointsCles = [
 ---
 
 <Master 
-  title="Module 4 : Neurobiologie & Apaisement du système nerveux | StressAction"
-  description="Découvrez comment reprendre la main sur une amygdale en alerte et réactiver le frein parasympathique grâce à la cohérence cardiaque et à la méthode Jacobson."
+  title={title}
+  description={description}
   image={heroBurnoutImg.src}
 >
   <main class="main">

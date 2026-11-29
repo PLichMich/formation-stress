@@ -3,9 +3,12 @@ import Master from '../layouts/Master.astro';
 import { Image } from 'astro:assets';
 import davidImg from '../assets/img/team/david-vandenbosch.jpg';
 import celineImg from '../assets/img/team/celine-mahieu.jpg';
+
+const title = "Nos Intervenants Psychologues TCC & ACT à Binche | StressAction";
+const description = "Découvrez les intervenants de StressAction : psychologues TCC et experts en gestion du stress et burnout intervenant à Binche, près de La Louvière (INAMI).";
 ---
 
-<Master title="L'Équipe | StressAction">
+<Master title={title} description={description}>
   <section class="section">
     <div class="container">
       <h1 class="text-center mb-5">Vos Intervenants</h1>

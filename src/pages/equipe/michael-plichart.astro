@@ -2,9 +2,12 @@
 import Master from '../../layouts/Master.astro';
 import { Image } from 'astro:assets';
 import michaelImg from '../../assets/img/team/michael-plichart.jpg';
+
+const title = "Michaël Plichart | Psychologue TCC Gestion du Stress à Binche & La Louvière";
+const description = "Michaël Plichart, psychologue TCC et fondateur de StressAction à Binche et La Louvière. Ateliers de gestion du stress et du burnout remboursés par l'INAMI.";
 ---
 
-<Master title="Michaël - Fondateur & Formateur | StressAction">
+<Master title={title} description={description}>
   <main class="main">
 
     <section class="profile-header section">

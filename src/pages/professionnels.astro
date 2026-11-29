@@ -4,9 +4,12 @@ import { Image } from 'astro:assets';
 import michaelImg from '../assets/img/team/michael-plichart.jpg';
 import davidImg from '../assets/img/team/david-vandenbosch.jpg';
 import celineImg from '../assets/img/team/celine-mahieu.jpg';
+
+const title = "Équipe de Psychologues TCC à Binche & La Louvière | StressAction";
+const description = "Rencontrez nos psychologues TCC spécialisés en gestion du stress et burnout à Binche et La Louvière : Michaël Plichart, Céline Mahieu et David Vandenbosch.";
 ---
 
-<Master title="Nos Intervenants | StressAction">
+<Master title={title} description={description}>
   <main class="main">
 
     <section class="profile-header section">

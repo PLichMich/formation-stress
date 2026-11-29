@@ -7,10 +7,13 @@ import blogTitleBgImg from '../assets/img/blog-page-title-bg.jpg';
 const optimizedBlogTitleBg = await getImage({ src: blogTitleBgImg });
 
 // On garde la structure mais on la vide pour l'instant
-const posts = []; 
+const posts = [];
+
+const title = "Blog Gestion du Stress, Burnout & TCC à Binche | StressAction";
+const description = "Articles et conseils de nos psychologues TCC à Binche et La Louvière sur la gestion du stress, la prévention du burnout, les neurosciences et le suivi INAMI.";
 ---
 
-<Master title="Blog | StressAction" bodyClass="blog-page">
+<Master title={title} description={description} bodyClass="blog-page">
 
   <div class="page-title dark-background" data-aos="fade" style={`background-image: url(${optimizedBlogTitleBg.src}); background-color: #1a0b33; padding: 80px 0;`}>
     <div class="container text-center">

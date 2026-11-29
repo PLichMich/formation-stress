@@ -48,11 +48,14 @@ const modules = [
 
 // Récupération de l'URL pour le partage
 const currentUrl = Astro.url.href;
+
+const title = "Surmonter le Burnout | Atelier Psychologue TCC à Binche | StressAction";
+const description = "Parcours de 5 ateliers TCC pour comprendre et surmonter le burnout à Binche (près de La Louvière). Sortez de l'épuisement avec remboursement INAMI.";
 ---
 
 <Master 
-  title="Formation : Réellement Comprendre le Burnout | StressAction" 
-  description="Un parcours de 5 journées basé sur les TCC et les neurosciences pour sortir de l'épuisement, reconstruire ses équilibres de vie et préparer une reprise sereine." 
+  title={title} 
+  description={description} 
   image={heroBurnoutImg.src}
 >
   <main class="main">

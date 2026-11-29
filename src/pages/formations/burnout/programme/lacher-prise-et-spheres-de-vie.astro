@@ -5,6 +5,9 @@ import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
+const title = "Module 3 : Lâcher-prise & Burnout | Atelier TCC Binche | StressAction";
+const description = "Sortez de l'hypercontrôle et rééquilibrez vos sphères de vie après un burnout. Atelier de groupe TCC à Binche (région de La Louvière), remboursé par l'INAMI.";
+
 const pointsCles = [
   {
     titre: "L'effet parachute",
@@ -26,8 +29,8 @@ const pointsCles = [
 ---
 
 <Master 
-  title="Module 3 : L'art du lâcher-prise et les sphères de vie | StressAction"
-  description="Désamorcez l'hypercontrôle et le piège de la monoculture professionnelle grâce à l'effet parachute et à la diversification des domaines de vie."
+  title={title}
+  description={description}
   image={heroBurnoutImg.src}
 >
   <main class="main">

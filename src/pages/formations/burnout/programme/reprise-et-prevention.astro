@@ -5,6 +5,9 @@ import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
+const title = "Module 5 : Reprise après Burnout & Prévention | TCC Binche | StressAction";
+const description = "Préparez un retour au travail serein après un burnout : assertivité, limites durables et plan anti-rechute en atelier TCC à Binche (La Louvière, INAMI).";
+
 const pointsCles = [
   {
     titre: "Désensibilisation & Déconditionnement",
@@ -26,8 +29,8 @@ const pointsCles = [
 ---
 
 <Master 
-  title="Module 5 : Préparer la reprise, déconditionnement et limites durables | StressAction"
-  description="Préparez un retour professionnel serein et sécurisé grâce aux TCC : désensibilisation, assertivité, pose de limites fermes et plan d'urgence anti-rechute."
+  title={title}
+  description={description}
   image={heroBurnoutImg.src}
 >
   <main class="main">

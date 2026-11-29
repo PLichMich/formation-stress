@@ -2,8 +2,24 @@
 // src/components/BaseHead.astro
 import fallbackOgImage from '../assets/img/kenny-eliason-teambuilding-unsplash.jpg';
 
-// On récupère title, description et image envoyés par Master.astro
-const { title, description, image } = Astro.props;
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string | { src: string };
+}
+
+const DEFAULT_TITLE = "StressAction | Ateliers de psychologie TCC à Binche (Burnout & Stress)";
+const DEFAULT_DESCRIPTION = "Ateliers collectifs de gestion du stress et du burnout par des psychologues TCC à Binche, près de La Louvière. Parcours éligibles au remboursement INAMI / PsyHainaut.";
+
+// On récupère title, description et image envoyés par Master.astro avec valeurs de repli
+const {
+  title = DEFAULT_TITLE,
+  description = DEFAULT_DESCRIPTION,
+  image
+} = Astro.props;
+
+const pageTitle = title?.trim() || DEFAULT_TITLE;
+const pageDescription = description?.trim() || DEFAULT_DESCRIPTION;
 
 // On prépare les URLs absolues (indispensable pour les réseaux sociaux)
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -13,21 +29,22 @@ const socialImageURL = new URL(resolvedImage || fallbackOgImage.src, Astro.url);
 
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link rel="canonical" href={canonicalURL} />
 
-<title>{title ? `${title} | StressAction` : 'StressAction - Gestion du Stress'}</title>
-<meta name="title" content={title} />
-<meta name="description" content={description} />
+<title>{pageTitle}</title>
+<meta name="title" content={pageTitle} />
+<meta name="description" content={pageDescription} />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content={canonicalURL} />
-<meta property="og:title" content={title} />
-<meta property="og:description" content={description} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={pageDescription} />
 <meta property="og:image" content={socialImageURL} />
 
 <meta property="twitter:card" content="summary_large_image" />
 <meta property="twitter:url" content={canonicalURL} />
-<meta property="twitter:title" content={title} />
-<meta property="twitter:description" content={description} />
+<meta property="twitter:title" content={pageTitle} />
+<meta property="twitter:description" content={pageDescription} />
 <meta property="twitter:image" content={socialImageURL} />
 
 <link rel="icon" type="image/png" href="/assets/img/favicon.png?v=1" />

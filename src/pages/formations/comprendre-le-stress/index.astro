@@ -22,9 +22,12 @@ const modules = [
 
 // Récupération de l'URL pour le partage
 const currentUrl = Astro.url.href;
+
+const title = "Comprendre le Stress | Atelier TCC à Binche par Michaël Plichart";
+const description = "Cycle de 5 ateliers de gestion du stress en psychologie TCC à Binche, près de La Louvière. Outils concrets et scientifiques, éligible au remboursement INAMI.";
 ---
 
-<Master title="Programme : Comprendre le Stress | StressAction" description="Un programme en cinq jours, basé sur les technique TCC, pour réellement comprendre le stress et comment il fonctionne afin de mieux le gérer et le vivre. Le tout à seulement 12,50€ au total" image={heroComprendreImg.src}>
+<Master title={title} description={description} image={heroComprendreImg.src}>
   <main class="main">
 
     <section class="hero-page d-flex align-items-center">

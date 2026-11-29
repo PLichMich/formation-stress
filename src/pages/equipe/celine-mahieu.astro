@@ -2,9 +2,12 @@
 import Master from '../../layouts/Master.astro';
 import { Image } from 'astro:assets';
 import celineImg from '../../assets/img/team/celine-mahieu.jpg';
+
+const title = "Céline Mahieu | Psychologue TCC Stress & Burnout à Binche | StressAction";
+const description = "Céline Mahieu, psychologue clinicienne TCC au Centre Les Oranges à Binche (proche de La Louvière). Accompagnement en gestion du stress, émotions et burnout.";
 ---
 
-<Master title="Céline Mahieu - Psychologue TCC | StressAction">
+<Master title={title} description={description}>
   <main class="main">
 
     <section class="profile-header section">
