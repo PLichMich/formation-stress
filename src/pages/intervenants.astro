@@ -1,5 +1,8 @@
 ---
 import Master from '../layouts/Master.astro';
+import { Image } from 'astro:assets';
+import davidImg from '../assets/img/team/david-vandenbosch.jpg';
+import celineImg from '../assets/img/team/celine-mahieu.jpg';
 ---
 
 <Master title="L'Équipe | StressAction">
@@ -10,7 +13,7 @@ import Master from '../layouts/Master.astro';
       <div class="row gy-5">
         <div class="col-lg-4">
           <div class="intervenant-card text-center">
-            <img src="/assets/img/team/david.jpg" class="img-fluid rounded-circle mb-3" alt="David Vandenbosch">
+            <Image src={davidImg} class="img-fluid rounded-circle mb-3" alt="David Vandenbosch" />
             <h3>David Vandenbosch</h3>
             <p class="text-primary">Expert ACT & Mindfulness</p>
             <p class="small">Fondateur d'ACT Thérapie et auteur aux éditions Dunod, David est une référence en gestion du burn-out.</p>
@@ -19,7 +22,7 @@ import Master from '../layouts/Master.astro';
 
         <div class="col-lg-4">
           <div class="intervenant-card text-center">
-            <img src="/assets/img/team/celine.jpg" class="img-fluid rounded-circle mb-3" alt="Céline Mahieu">
+            <Image src={celineImg} class="img-fluid rounded-circle mb-3" alt="Céline Mahieu" />
             <h3>Céline Mahieu</h3>
             <p class="text-primary">Psychologue Clinicienne & Chercheuse</p>
             <p class="small">Spécialiste TCC à l'ULB, elle allie rigueur scientifique et accompagnement humain en première ligne.</p>

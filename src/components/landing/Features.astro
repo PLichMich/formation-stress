@@ -1,3 +1,7 @@
+---
+import { Image } from 'astro:assets';
+import iphoneImg from '../../assets/img/iphone.png';
+---
     <section id="features" class="features section">
 
       <div class="container">
@@ -67,7 +71,7 @@
           </div>
           <div class="col-lg-5 position-relative" data-aos="zoom-out" data-aos-delay="200">
             <div class="phone-wrap">
-              <img src="assets/img/iphone.png" alt="Image" class="img-fluid">
+              <Image src={iphoneImg} alt="Image" class="img-fluid" />
             </div>
           </div>
         </div>

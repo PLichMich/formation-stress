@@ -1,5 +1,7 @@
 ---
 import Master from '../../layouts/Master.astro';
+import { Image } from 'astro:assets';
+import celineImg from '../../assets/img/team/celine-mahieu.jpg';
 ---
 
 <Master title="Céline Mahieu - Psychologue TCC | StressAction">
@@ -10,7 +12,7 @@ import Master from '../../layouts/Master.astro';
         <div class="row gy-4 align-items-center">
           <div class="col-lg-4 text-center">
             <div class="photo-wrapper">
-                <img src="/assets/img/team/celine-mahieu.jpg" alt="Céline Mahieu" class="img-fluid rounded-circle profile-img">
+                <Image src={celineImg} alt="Céline Mahieu" class="img-fluid rounded-circle profile-img" />
             </div>
           </div>
           <div class="col-lg-8">

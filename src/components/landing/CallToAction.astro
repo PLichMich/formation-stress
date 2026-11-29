@@ -1,9 +1,11 @@
 ---
 // src/components/landing/CallToAction.astro
+import { Image } from 'astro:assets';
+import sentierDePierresImg from '../../assets/img/sentier-de-pierres.png';
 ---
 <section id="call-to-action" class="call-to-action section dark-background">
 
-  <img src="assets/img/sentier-de-pierres.png" alt="Fond sérénité">
+  <Image src={sentierDePierresImg} alt="Fond sérénité" />
 
   <div class="container">
     <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">

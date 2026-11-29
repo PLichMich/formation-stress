@@ -1,6 +1,9 @@
 ---
 import Master from '../../../layouts/Master.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
+import WaitlistModal from '../../../components/WaitlistModal.astro';
+import { Image } from 'astro:assets';
+import heroComprendreImg from '../../../assets/img/hero-formation-comprendre.png';
 
 const objectifs = [
   "Maîtriser les outils d'apaisement immédiat (Cohérence cardiaque, Jacobson, Pleine conscience)",
@@ -21,7 +24,7 @@ const modules = [
 const currentUrl = Astro.url.href;
 ---
 
-<Master title="Programme : Comprendre le Stress | StressAction" description="Un programme en cinq jours, basé sur les technique TCC, pour réellement comprendre le stress et comment il fonctionne afin de mieux le gérer et le vivre. Le tout à seulement 12,50€ au total" image="/assets/img/hero-formation-comprendre.png">
+<Master title="Programme : Comprendre le Stress | StressAction" description="Un programme en cinq jours, basé sur les technique TCC, pour réellement comprendre le stress et comment il fonctionne afin de mieux le gérer et le vivre. Le tout à seulement 12,50€ au total" image={heroComprendreImg.src}>
   <main class="main">
 
     <section class="hero-page d-flex align-items-center">
@@ -49,7 +52,7 @@ const currentUrl = Astro.url.href;
 
           <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
             <div class="hero-image-wrapper p-3 bg-white shadow-lg rounded-4">
-                <img src="/assets/img/hero-formation-comprendre.png" alt="Philosophie de sérénité et d'autonomie StressAction" class="img-fluid rounded-3">
+                <Image src={heroComprendreImg} alt="Philosophie de sérénité et d'autonomie StressAction" class="img-fluid rounded-3" />
             </div>
           </div>
 
@@ -106,26 +109,18 @@ const currentUrl = Astro.url.href;
         </div>
     </section>
 
-<section class="py-5 bg-dark text-white text-center">
-    <div class="container">
-        <h3 class="text-warning">Prochaine session à Peronnes-Lez-Binche</h3>
-        <p class="opacity-75 mb-4">juin 2026 - Rue Joseph Wauters n°191</p>
-        
-        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-            <a href="/formations/comprendre-le-stress/sessions/juin-2026-binche-dv" 
-               class="btn btn-primary btn-lg px-4">
-               M'inscrire maintenant
-            </a>
-
-            <a href="/formations/comprendre-le-stress/liste-attente" 
-               class="btn btn-outline-light btn-lg px-4">
-               Je ne suis pas disponible, m'avertir de la prochaine session
-            </a>
-        </div>
-    </div>
+<section id="prochaine-session" class="py-5 bg-dark text-white text-center">
+  <div class="container text-center mt-4">
+    <p class="opacity-75 mb-4">Prochain cycle : Printemps 2027 (Dates à confirmer)</p>
+    <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#waitlistModal" data-formation="Mieux comprendre le Stress">
+      Rejoindre la liste d'attente
+    </button>
+  </div>
 </section>
 
   </main>
+
+  <WaitlistModal />
 </Master>
 
 <style>

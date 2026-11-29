@@ -1,0 +1,243 @@
+---
+// src/components/WaitlistModal.astro
+---
+
+<div
+  class="modal fade"
+  id="waitlistModal"
+  tabindex="-1"
+  aria-labelledby="waitlistModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 shadow rounded-4 overflow-hidden">
+      <div class="modal-header border-bottom-0 pb-0 px-4 pt-4">
+        <div>
+          <h5 class="modal-title fw-bold text-dark" id="waitlistModalLabel">
+            Rejoindre la liste d'attente
+          </h5>
+          <p class="text-muted small mb-0">
+            Laissez vos coordonnées pour être contacté(e) en priorité dès l'ouverture des places.
+          </p>
+        </div>
+        <button
+          type="button"
+          class="btn-close align-self-start"
+          data-bs-dismiss="modal"
+          aria-label="Fermer"
+        ></button>
+      </div>
+
+      <div class="modal-body p-4">
+        <form id="waitlistModalForm">
+          <input type="hidden" name="type" value="liste_attente" />
+
+          <div class="mb-3">
+            <label for="waitlist-formation" class="form-label fw-semibold small">
+              Atelier souhaité <span class="text-danger">*</span>
+            </label>
+            <select
+              id="waitlist-formation"
+              name="formation"
+              class="form-select"
+              required
+            >
+              <option value="" disabled selected>Choisissez un atelier...</option>
+              <option value="Comprendre et surmonter le Burnout">Comprendre et surmonter le Burnout</option>
+              <option value="Mieux comprendre le Stress">Mieux comprendre le Stress</option>
+              <!-- Option masquée temporairement en attendant la finalisation de l'atelier TOC -->
+              <!-- <option value="Troubles Anxieux & TOC">Troubles Anxieux & TOC</option> -->
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="waitlist-name" class="form-label fw-semibold small">
+              Nom et Prénom <span class="text-danger">*</span>
+            </label>
+            <input
+              type="text"
+              id="waitlist-name"
+              name="name"
+              class="form-control"
+              placeholder="Ex: Jean Dupont"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="waitlist-email" class="form-label fw-semibold small">
+              Adresse Email <span class="text-danger">*</span>
+            </label>
+            <input
+              type="email"
+              id="waitlist-email"
+              name="email"
+              class="form-control"
+              placeholder="jean@email.be"
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <label for="waitlist-phone" class="form-label fw-semibold small">
+              Téléphone <span class="text-muted fw-normal">(optionnel)</span>
+            </label>
+            <input
+              type="tel"
+              id="waitlist-phone"
+              name="phone"
+              class="form-control"
+              placeholder="Ex: 0470 00 00 00"
+            />
+          </div>
+
+          <div
+            id="waitlistModalError"
+            class="alert alert-danger small py-2 d-none"
+            role="alert"
+          >
+            Une erreur est survenue lors de l'envoi. Veuillez réessayer ou nous contacter directement.
+          </div>
+
+          <div class="d-grid">
+            <button
+              type="submit"
+              id="waitlistModalSubmit"
+              class="btn btn-dark fw-bold py-2 rounded-3"
+            >
+              M'inscrire sur la liste d'attente
+            </button>
+          </div>
+        </form>
+
+        <div id="waitlistModalSuccess" class="text-center py-3 d-none" role="status">
+          <div class="mb-3 text-success fs-1">
+            <i class="bi bi-check-circle-fill"></i>
+          </div>
+          <h5 class="fw-bold text-dark">Inscription enregistrée !</h5>
+          <p class="text-muted small mb-4">
+            Merci ! Votre demande a bien été ajoutée à notre liste d'attente. Nous reviendrons vers vous en priorité.
+          </p>
+          <button
+            type="button"
+            class="btn btn-outline-dark rounded-3 px-4 fw-semibold"
+            data-bs-dismiss="modal"
+          >
+            Fermer
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const SCRIPT_URLS_BY_FORMATION: Record<string, string | undefined> = {
+    'Comprendre et surmonter le Burnout': import.meta.env.PUBLIC_BURNOUT_FORMATION_URL,
+    'Mieux comprendre le Stress': import.meta.env.PUBLIC_STRESS_FORMATION_URL,
+  };
+  const DEFAULT_SUBMIT_LABEL = "M'inscrire sur la liste d'attente";
+
+  const modalEl = document.getElementById('waitlistModal');
+  const form = document.getElementById('waitlistModalForm');
+  const formationSelect = document.getElementById('waitlist-formation');
+  const submitBtn = document.getElementById('waitlistModalSubmit');
+  const successBox = document.getElementById('waitlistModalSuccess');
+  const errorBox = document.getElementById('waitlistModalError');
+
+  const resetModalState = () => {
+    if (form instanceof HTMLFormElement) {
+      form.reset();
+      form.classList.remove('d-none');
+    }
+    if (successBox) {
+      successBox.classList.add('d-none');
+    }
+    if (errorBox) {
+      errorBox.classList.add('d-none');
+    }
+    if (submitBtn instanceof HTMLButtonElement) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = DEFAULT_SUBMIT_LABEL;
+    }
+  };
+
+  if (modalEl) {
+    modalEl.addEventListener('show.bs.modal', (event) => {
+      if (errorBox) {
+        errorBox.classList.add('d-none');
+      }
+
+      const bsEvent = event as Event & { relatedTarget?: HTMLElement | null };
+      const formation = bsEvent.relatedTarget?.getAttribute('data-formation');
+
+      if (formation && formationSelect instanceof HTMLSelectElement) {
+        const hasMatchingOption = Array.from(formationSelect.options).some(
+          (opt) => opt.value === formation
+        );
+        if (hasMatchingOption) {
+          formationSelect.value = formation;
+        }
+      }
+    });
+
+    modalEl.addEventListener('hidden.bs.modal', () => {
+      resetModalState();
+    });
+  }
+
+  if (form instanceof HTMLFormElement) {
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      if (errorBox) {
+        errorBox.classList.add('d-none');
+      }
+
+      const selectedFormation =
+        formationSelect instanceof HTMLSelectElement ? formationSelect.value : '';
+      const scriptUrl = SCRIPT_URLS_BY_FORMATION[selectedFormation];
+
+      if (!scriptUrl) {
+        console.error(
+          `Aucune URL de script configurée pour l'atelier sélectionné : "${selectedFormation}".`
+        );
+        if (errorBox) {
+          errorBox.classList.remove('d-none');
+        }
+        return;
+      }
+
+      if (submitBtn instanceof HTMLButtonElement) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Envoi en cours...';
+      }
+
+      try {
+        const response = await fetch(scriptUrl, {
+          method: 'POST',
+          body: new FormData(form),
+        });
+
+        if (!response.ok && response.type !== 'opaque') {
+          throw new Error(`HTTP ${response.status}`);
+        }
+
+        form.classList.add('d-none');
+        if (successBox) {
+          successBox.classList.remove('d-none');
+        }
+        form.reset();
+      } catch (error) {
+        console.error("Erreur lors de l'envoi de la liste d'attente :", error);
+        if (submitBtn instanceof HTMLButtonElement) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = DEFAULT_SUBMIT_LABEL;
+        }
+        if (errorBox) {
+          errorBox.classList.remove('d-none');
+        }
+      }
+    });
+  }
+</script>

@@ -1,3 +1,7 @@
+---
+import { Image } from 'astro:assets';
+import logoMosaique from '../assets/img/Logo-Mosaique.png';
+---
 <footer id="footer" class="footer light-background">
 
   <div class="footer-top">
@@ -15,7 +19,7 @@
                style="display: inline-block; background-color: #6f42c1; padding: 10px 20px; border-radius: 8px; transition: 0.3s; box-shadow: 0 4px 10px rgba(111, 66, 193, 0.2);"
                onmouseover="this.style.backgroundColor='#5a32a3'" 
                onmouseout="this.style.backgroundColor='#6f42c1'">
-              <img src="/assets/img/Logo-Mosaique.png" alt="Partenaire Réseau Mosaique" style="height: 40px; object-fit: contain;">
+              <Image src={logoMosaique} alt="Partenaire Réseau Mosaique" style="height: 40px; width: auto; object-fit: contain;" />
             </a>
           </div>
         </div>

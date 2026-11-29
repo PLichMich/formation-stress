@@ -1,6 +1,10 @@
 ---
 import Master from '../layouts/Master.astro';
 import Sidebar from '../components/Sidebar.astro';
+import { getImage } from 'astro:assets';
+import blogTitleBgImg from '../assets/img/blog-page-title-bg.jpg';
+
+const optimizedBlogTitleBg = await getImage({ src: blogTitleBgImg });
 
 // On garde la structure mais on la vide pour l'instant
 const posts = []; 
@@ -8,7 +12,7 @@ const posts = [];
 
 <Master title="Blog | StressAction" bodyClass="blog-page">
 
-  <div class="page-title dark-background" data-aos="fade" style="background-image: url(/assets/img/blog-page-title-bg.jpg); background-color: #1a0b33; padding: 80px 0;">
+  <div class="page-title dark-background" data-aos="fade" style={`background-image: url(${optimizedBlogTitleBg.src}); background-color: #1a0b33; padding: 80px 0;`}>
     <div class="container text-center">
       <h1 class="display-4 fw-bold text-white">Le Blog StressAction</h1>
       <nav class="breadcrumbs d-flex justify-content-center">

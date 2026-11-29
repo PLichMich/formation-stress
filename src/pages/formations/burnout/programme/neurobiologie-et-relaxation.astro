@@ -1,6 +1,7 @@
 ---
 import Master from '../../../../layouts/Master.astro';
 import ShareButtons from '../../../../components/ShareButtons.astro';
+import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
@@ -27,7 +28,7 @@ const pointsCles = [
 <Master 
   title="Module 4 : Neurobiologie & Apaisement du système nerveux | StressAction"
   description="Découvrez comment reprendre la main sur une amygdale en alerte et réactiver le frein parasympathique grâce à la cohérence cardiaque et à la méthode Jacobson."
-  image="/assets/img/hero-formation-burnout.png"
+  image={heroBurnoutImg.src}
 >
   <main class="main">
 

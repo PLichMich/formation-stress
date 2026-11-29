@@ -1,6 +1,7 @@
 ---
 import Master from '../../../../layouts/Master.astro';
 import ShareButtons from '../../../../components/ShareButtons.astro';
+import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
@@ -27,7 +28,7 @@ const pointsCles = [
 <Master 
   title="Module 5 : Préparer la reprise, déconditionnement et limites durables | StressAction"
   description="Préparez un retour professionnel serein et sécurisé grâce aux TCC : désensibilisation, assertivité, pose de limites fermes et plan d'urgence anti-rechute."
-  image="/assets/img/hero-formation-burnout.png"
+  image={heroBurnoutImg.src}
 >
   <main class="main">
 

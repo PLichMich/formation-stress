@@ -1,5 +1,7 @@
 ---
 import Master from '../../layouts/Master.astro';
+import { Image } from 'astro:assets';
+import michaelImg from '../../assets/img/team/michael-plichart.jpg';
 ---
 
 <Master title="Michaël - Fondateur & Formateur | StressAction">
@@ -10,7 +12,7 @@ import Master from '../../layouts/Master.astro';
         <div class="row gy-4 align-items-center">
           <div class="col-lg-4 text-center">
             <div class="photo-wrapper">
-                <img src="/assets/img/team/michael-plichart.jpg" alt="Michaël" class="img-fluid rounded-circle profile-img">
+                <Image src={michaelImg} alt="Michaël" class="img-fluid rounded-circle profile-img" />
             </div>
           </div>
           <div class="col-lg-8">

@@ -1,10 +1,18 @@
 ---
 import Master from '../layouts/Master.astro';
+import WaitlistModal from '../components/WaitlistModal.astro';
+import { Image, getImage } from 'astro:assets';
+import formationsBgImg from '../assets/img/vitaly-gariev-formations-unsplash.jpg';
+import logoMosaique from '../assets/img/Logo-Mosaique.png';
+import michaelImg from '../assets/img/team/michael-plichart.jpg';
+import celineImg from '../assets/img/team/celine-mahieu.jpg';
+
+const optimizedFormationsBg = await getImage({ src: formationsBgImg });
 ---
 
 <Master title="Nos Formations | StressAction">
 
-  <div class="page-title dark-background" style="background-image: url('/assets/img/vitaly-gariev-formations-unsplash.jpg'); background-size: cover; background-position: center; padding: 120px 0 80px 0; position: relative;">
+  <div class="page-title dark-background" style={`background-image: url('${optimizedFormationsBg.src}'); background-size: cover; background-position: center; padding: 120px 0 80px 0; position: relative;`}>
     <div class="container text-center" style="position: relative; z-index: 2;">
       <h1 style="font-size: 2.8rem; font-weight: 700;">S'outiller face au stress pour devenir acteur de votre sérénité.</h1>
       <p class="lead mt-3">Découvrez notre collection de formations TCC conçues pour vous apprendre à "pêcher" par vous-même.</p>
@@ -42,7 +50,7 @@ import Master from '../layouts/Master.astro';
                     </div>
 
                     <div class="ms-sm-3 ps-sm-3 border-sm-start border-white-50 mt-3 mt-sm-0">
-                      <img src="/assets/img/Logo-Mosaique.png" alt="Logo PsyHainaut" style="height: 50px; max-width: 100%; object-fit: contain;">
+                      <Image src={logoMosaique} alt="Logo PsyHainaut" style="height: 50px; width: auto; max-width: 100%; object-fit: contain;" />
                     </div>
                   </a>
 
@@ -50,9 +58,16 @@ import Master from '../layouts/Master.astro';
                     <a href="/formations/burnout" class="btn btn-outline-secondary flex-fill" style="border-radius: 50px; padding: 12px; font-weight: 600;">
                       Découvrir le programme
                     </a>
-                    <a href="/formations/burnout/sessions/septembre-2026-binche-dv" class="btn flex-fill" style="background: var(--accent-color); color: white; border-radius: 50px; padding: 12px; font-weight: 600; transition: 0.3s;">
-                      S'inscrire à cette session
-                    </a>
+                    <button
+                      type="button"
+                      class="btn flex-fill"
+                      style="background: var(--accent-color); color: white; border-radius: 50px; padding: 12px; font-weight: 600; transition: 0.3s;"
+                      data-bs-toggle="modal"
+                      data-bs-target="#waitlistModal"
+                      data-formation="Comprendre et surmonter le Burnout"
+                    >
+                      Rejoindre la liste d'attente
+                    </button>
                   </div>
                 </div>
 
@@ -63,7 +78,7 @@ import Master from '../layouts/Master.astro';
                     <div class="d-flex flex-column gap-4">
                       
                       <div class="d-flex align-items-center text-start p-2" style="background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
-                        <img src="/assets/img/team/michael-plichart.jpg" alt="Michaël Plichart" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color);">
+                        <Image src={michaelImg} width={150} alt="Michaël Plichart" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color);" />
                         <div class="ms-3">
                           <h6 class="mb-0" style="font-weight: 700;">Michaël Plichart</h6>
                           <small class="text-muted">Psychologue & Formateur</small>
@@ -71,7 +86,7 @@ import Master from '../layouts/Master.astro';
                       </div>
 
                       <div class="d-flex align-items-center text-start p-2" style="background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
-                        <img src="/assets/img/team/celine-mahieu.jpg" alt="Céline Mahieu" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color);">
+                        <Image src={celineImg} alt="Céline Mahieu" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color);" />
                         <div class="ms-3">
                           <h6 class="mb-0" style="font-weight: 700;">Céline Mahieu</h6>
                           <small class="text-muted">Psychothérapeute TCC</small>
@@ -116,7 +131,7 @@ import Master from '../layouts/Master.astro';
                     </div>
 
                     <div class="ms-sm-3 ps-sm-3 border-sm-start border-white-50 mt-3 mt-sm-0">
-                      <img src="/assets/img/Logo-Mosaique.png" alt="Logo PsyHainaut" style="height: 50px; max-width: 100%; object-fit: contain;">
+                      <Image src={logoMosaique} alt="Logo PsyHainaut" style="height: 50px; width: auto; max-width: 100%; object-fit: contain;" />
                     </div>
                   </a>
 
@@ -124,9 +139,16 @@ import Master from '../layouts/Master.astro';
                     <a href="/formations/comprendre-le-stress" class="btn btn-outline-secondary flex-fill" style="border-radius: 50px; padding: 12px; font-weight: 600;">
                       Découvrir le programme
                     </a>
-                    <a href="/formations/comprendre-le-stress/liste-attente" class="btn btn-outline-dark flex-fill" style="border-radius: 50px; padding: 12px; font-weight: 600; transition: 0.3s;">
+                    <button
+                      type="button"
+                      class="btn btn-outline-dark flex-fill"
+                      style="border-radius: 50px; padding: 12px; font-weight: 600; transition: 0.3s;"
+                      data-bs-toggle="modal"
+                      data-bs-target="#waitlistModal"
+                      data-formation="Mieux comprendre le Stress"
+                    >
                       Rejoindre la liste d'attente (prochaine session)
-                    </a>
+                    </button>
                   </div>
                 </div>
 
@@ -137,7 +159,7 @@ import Master from '../layouts/Master.astro';
                     <div class="d-flex flex-column gap-4">
                       
                       <div class="d-flex align-items-center text-start p-2" style="background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
-                        <img src="/assets/img/team/michael-plichart.jpg" alt="Michaël Plichart" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid #ccc;">
+                        <Image src={michaelImg} width={150} alt="Michaël Plichart" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid #ccc;" />
                         <div class="ms-3">
                           <h6 class="mb-0" style="font-weight: 700;">Michaël Plichart</h6>
                           <small class="text-muted">Psychologue & Formateur</small>
@@ -145,7 +167,7 @@ import Master from '../layouts/Master.astro';
                       </div>
 
                       <div class="d-flex align-items-center text-start p-2" style="background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
-                        <img src="/assets/img/team/celine-mahieu.jpg" alt="Céline Mahieu" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid #ccc;">
+                        <Image src={celineImg} alt="Céline Mahieu" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid #ccc;" />
                         <div class="ms-3">
                           <h6 class="mb-0" style="font-weight: 700;">Céline Mahieu</h6>
                           <small class="text-muted">Psychothérapeute TCC</small>
@@ -172,6 +194,8 @@ import Master from '../layouts/Master.astro';
       </div>
     </div>
   </section>
+
+  <WaitlistModal />
 
 </Master>
 

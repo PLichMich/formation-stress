@@ -3,11 +3,12 @@
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import BaseHead from '../components/BaseHead.astro';
+import defaultOgImage from '../assets/img/hero-formation-comprendre.png';
 
 const { 
   title, 
   description = "StressAction : Formations pour la maîtrise du stress et de l'anxiété.", 
-  image = "/assets/img/hero-formation-comprendre.png" 
+  image = defaultOgImage.src 
 } = Astro.props;
 ---
 

@@ -1,6 +1,9 @@
 ---
 import Master from '../../../layouts/Master.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
+import WaitlistModal from '../../../components/WaitlistModal.astro';
+import { Image } from 'astro:assets';
+import heroBurnoutImg from '../../../assets/img/hero-formation-burnout.jpg';
 
 const objectifs = [
   "Comprendre la genèse physiologique et psychologique du burn-out (Courbe de Selye, amygdale)",
@@ -50,7 +53,7 @@ const currentUrl = Astro.url.href;
 <Master 
   title="Formation : Réellement Comprendre le Burnout | StressAction" 
   description="Un parcours de 5 journées basé sur les TCC et les neurosciences pour sortir de l'épuisement, reconstruire ses équilibres de vie et préparer une reprise sereine." 
-  image="/assets/img/hero-formation-burnout.png"
+  image={heroBurnoutImg.src}
 >
   <main class="main">
 
@@ -81,7 +84,7 @@ const currentUrl = Astro.url.href;
 
           <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
             <div class="hero-image-wrapper p-3 bg-white shadow-lg rounded-4">
-              <img src="/assets/img/hero-formation-burnout.jpg" alt="Programme de rétablissement du burnout StressAction" class="img-fluid rounded-3">
+              <Image src={heroBurnoutImg} width={900} alt="Programme de rétablissement du burnout StressAction" class="img-fluid rounded-3" />
             </div>
           </div>
 
@@ -163,25 +166,17 @@ const currentUrl = Astro.url.href;
 
     <!-- SECTION SESSION / APPEL A L'ACTION -->
     <section id="prochaine-session" class="py-5 bg-dark text-white text-center">
-      <div class="container">
-        <h3 class="text-warning mb-2">Prochain cycle d'ateliers</h3>
-        <p class="opacity-75 mb-4">Centre thérapeutique Les Oranges — Rue Joseph Wauters n°191, Péronnes-lez-Binche</p>
-        
-        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-          <a href="/formations/burnout/sessions/septembre-2026-binche-dv" 
-             class="btn btn-primary btn-lg px-4">
-            Consulter les dates & s'inscrire
-          </a>
-
-          <a href="/formations/burnout/liste-attente" 
-             class="btn btn-outline-light btn-lg px-4">
-            Rejoindre la liste d'attente
-          </a>
-        </div>
+      <div class="container text-center mt-4">
+        <p class="opacity-75 mb-4">Prochain cycle : Décembre 2026 — Centre thérapeutique Les Oranges (Péronnes-lez-Binche)</p>
+        <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#waitlistModal" data-formation="Comprendre et surmonter le Burnout">
+          Rejoindre la liste d'attente
+        </button>
       </div>
     </section>
 
   </main>
+
+  <WaitlistModal />
 </Master>
 
 <style>

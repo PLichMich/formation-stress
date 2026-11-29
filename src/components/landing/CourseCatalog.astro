@@ -1,5 +1,9 @@
 ---
 // src/components/landing/CourseCatalog.astro
+import { Image } from 'astro:assets';
+import formationStressImg from '../../assets/img/formation-comprendre-le-stress.png';
+import burnoutBincheImg from '../../assets/img/image-burnout-binche.jpg';
+import anxieteTagImg from '../../assets/img/anxiete-generalisee-tag-binche.jpg';
 ---
 <section id="courses" class="courses section bg-light py-5">
   <div class="container">
@@ -14,7 +18,7 @@
       <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="100">
         <div class="course-card shadow-sm rounded-4 overflow-hidden bg-white h-100 border-0 position-relative">
           <div class="course-badge px-3 py-1 bg-primary text-white position-absolute mt-3 ms-3 rounded-pill small">Disponible</div>
-          <img src="/assets/img/formation-comprendre-le-stress.png" alt="Atelier de groupe Mieux comprendre le Stress" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;">
+          <Image src={formationStressImg} width={800} alt="Atelier de groupe Mieux comprendre le Stress" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;" />
           <div class="p-4 d-flex flex-column" style="height: calc(100% - 220px);">
             <h4 class="fw-bold">Mieux comprendre le Stress</h4>
             <p class="text-muted small mb-4">Un programme complet pour comprendre ses mécanismes biologiques, désamorcer les freins et reprendre le contrôle par la TCC.</p>
@@ -31,7 +35,7 @@
       <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
         <div class="course-card shadow-sm rounded-4 overflow-hidden bg-white h-100 border-0 position-relative">
           <div class="course-badge px-3 py-1 bg-primary text-white position-absolute mt-3 ms-3 rounded-pill small">Nouveau</div>
-          <img src="/assets/img/image-burnout-binche.jpg" alt="Atelier de groupe Réellement comprendre et surmonter le Burnout" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;">
+          <Image src={burnoutBincheImg} width={800} alt="Atelier de groupe Réellement comprendre et surmonter le Burnout" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;" />
           <div class="p-4 d-flex flex-column" style="height: calc(100% - 220px);">
             <h4 class="fw-bold">Comprendre et surmonter le Burnout</h4>
             <p class="text-muted small mb-4">Désamorcer l'épuisement, stopper les ruminations toxiques, sortir de l'hypercontrôle et sécuriser la reprise professionnelle.</p>
@@ -48,7 +52,7 @@
       <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
         <div class="course-card shadow-sm rounded-4 overflow-hidden bg-white h-100 border-0 position-relative">
           <div class="course-badge px-3 py-1 bg-secondary text-white position-absolute mt-3 ms-3 rounded-pill small">À venir</div>
-          <img src="/assets/img/anxiete-generalisee-tag-binche.jpg" alt="Atelier Trouble Anxiété Généralisée (TAG)" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;">
+          <Image src={anxieteTagImg} width={800} alt="Atelier Trouble Anxiété Généralisée (TAG)" class="img-fluid" style="height: 220px; object-fit: cover; width: 100%;" />
           <div class="p-4 d-flex flex-column" style="height: calc(100% - 220px);">
             <h4 class="fw-bold">Apprivoiser l'Anxiété Généralisée (TAG)</h4>
             <p class="text-muted small mb-4">Casser le cycle des inquiétudes chroniques, apprivoiser l'intolérance à l'incertitude et relâcher les tensions corporelles par les TCC.</p>

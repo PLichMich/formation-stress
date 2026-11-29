@@ -7,6 +7,7 @@ import WhyUs from '../components/landing/WhyUs.astro';
 import CourseCatalog from '../components/landing/CourseCatalog.astro'; // Nouvelle section
 import TeamPreview from '../components/landing/TeamPreview.astro'; 
 import CallToAction from '../components/landing/CallToAction.astro'; 
+import WaitlistModal from '../components/WaitlistModal.astro';
 ---
 
 <Master title="StressAction | Expertise en gestion du stress et TCC">
@@ -14,6 +15,114 @@ import CallToAction from '../components/landing/CallToAction.astro';
   <main class="main">
 
     <Hero />
+
+    <!-- SECTION AGENDA & LISTES D'ATTENTE -->
+    <section id="agenda" class="py-5 bg-light border-bottom">
+      <div class="container">
+        
+        <!-- En-tête de la section -->
+        <div class="text-center mb-5">
+          <h5 class="text-warning fw-bold text-uppercase small mb-2" style="letter-spacing: 2px;">Rejoindre un groupe</h5>
+          <h2 class="display-6 fw-bold text-dark mb-4" style="font-family: 'Lora', serif;">Agenda & Inscriptions</h2>
+          <div class="mx-auto bg-success rounded-pill" style="width: 60px; height: 4px;"></div>
+          <p class="mt-4 text-secondary mx-auto" style="max-width: 600px;">
+            Nos ateliers se déroulent en petits groupes. Si un cycle est complet ou en préparation, inscrivez-vous sur la liste d'attente pour être prioritaire lors de la prochaine ouverture.
+          </p>
+        </div>
+
+        <!-- Grille des ateliers -->
+        <div class="row g-4 justify-content-center">
+          
+          <!-- CARTE 1 : BURNOUT -->
+          <div class="col-12 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 rounded-4 position-relative overflow-hidden">
+              <span class="position-absolute top-0 end-0 bg-success text-white px-3 py-1 fw-bold" style="font-size: 0.75rem; border-bottom-left-radius: 8px;">DISPONIBLE</span>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-dark mt-2">Surmonter le Burnout</h3>
+                <p class="text-muted small fw-medium mb-4">Animé par M. Plichart & A. Dulong-Pont</p>
+                
+                <div class="mb-4">
+                  <p class="mb-2 text-dark small">
+                    <strong>Prochain cycle : Décembre 2026</strong><br/>
+                    <span class="text-muted">Jeudis 3/12, 17/12, 07/01, 14/01, 21/01<br/>De 9h00 à 11h00</span>
+                  </p>
+                  <p class="mb-0 text-dark small">
+                    📍 Centre Les Oranges (Binche)
+                  </p>
+                </div>
+                <!-- Bouton (à lier à la modale) -->
+                <button
+                  type="button"
+                  class="btn btn-dark w-100 fw-bold mt-auto rounded-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#waitlistModal"
+                  data-formation="Comprendre et surmonter le Burnout"
+                >
+                  M'inscrire à ce cycle
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARTE 2 : GESTION DU STRESS -->
+          <div class="col-12 col-lg-4">
+            <div class="card h-100 shadow-sm border border-light rounded-4 position-relative overflow-hidden bg-white opacity-75">
+              <span class="position-absolute top-0 end-0 bg-secondary text-white px-3 py-1 fw-bold" style="font-size: 0.75rem; border-bottom-left-radius: 8px;">EN COURS</span>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-dark mt-2">Comprendre le Stress</h3>
+                <p class="text-muted small fw-medium mb-4">Programme TCC en 5 modules</p>
+                
+                <div class="mb-4">
+                  <p class="mb-2 text-dark small">
+                    <strong>Prochain départ : Printemps 2027</strong><br/>
+                    <span class="text-muted">Dates à confirmer</span>
+                  </p>
+                </div>
+                <!-- Bouton (à lier à la modale) -->
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary w-100 fw-bold mt-auto rounded-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#waitlistModal"
+                  data-formation="Mieux comprendre le Stress"
+                >
+                  Rejoindre la liste d'attente
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {/* CARTE 3 : TOC (masquée temporairement en attendant la finalisation)
+          <div class="col-12 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 rounded-4 position-relative overflow-hidden" style="background-color: #f0f9ff;">
+              <span class="position-absolute top-0 end-0 bg-info text-white px-3 py-1 fw-bold" style="font-size: 0.75rem; border-bottom-left-radius: 8px;">NOUVEAU</span>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-dark mt-2">Ateliers TOC / TAG</h3>
+                <p class="text-muted small fw-medium mb-4">Troubles Anxieux & Obsessionnels</p>
+                
+                <div class="mb-4">
+                  <p class="mb-2 text-dark small">
+                    <strong>Statut : En constitution</strong><br/>
+                    <span class="text-muted">Le cycle démarrera dès qu'un groupe de 6 personnes sera formé.</span>
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-info text-white w-100 fw-bold mt-auto rounded-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#waitlistModal"
+                  data-formation="Troubles Anxieux & TOC"
+                >
+                  M'avertir de l'ouverture
+                </button>
+              </div>
+            </div>
+          </div>
+          */}
+
+        </div>
+      </div>
+    </section>
 
     <About />
 
@@ -28,5 +137,7 @@ import CallToAction from '../components/landing/CallToAction.astro';
     <CallToAction />
 
   </main>
+
+  <WaitlistModal />
 
 </Master>

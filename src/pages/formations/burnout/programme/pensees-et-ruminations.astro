@@ -1,6 +1,7 @@
 ---
 import Master from '../../../../layouts/Master.astro';
 import ShareButtons from '../../../../components/ShareButtons.astro';
+import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
@@ -27,7 +28,7 @@ const pointsCles = [
 <Master 
   title="Module 2 : Le piège des pensées et stopper les ruminations | StressAction"
   description="Désamorcez les ruminations mentales et les distorsions cognitives qui alimentent le burnout grâce aux outils de restructuration TCC."
-  image="/assets/img/hero-formation-burnout.jpg"
+  image={heroBurnoutImg.src}
 >
   <main class="main">
 

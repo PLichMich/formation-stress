@@ -1,5 +1,9 @@
 ---
 import Master from '../layouts/Master.astro';
+import { Image } from 'astro:assets';
+import michaelImg from '../assets/img/team/michael-plichart.jpg';
+import davidImg from '../assets/img/team/david-vandenbosch.jpg';
+import celineImg from '../assets/img/team/celine-mahieu.jpg';
 ---
 
 <Master title="Nos Intervenants | StressAction">
@@ -19,7 +23,7 @@ import Master from '../layouts/Master.astro';
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="card member-card h-100 border-0 shadow-sm text-center p-4">
               <div class="mb-3">
-                <img src="/assets/img/team/michael-plichart.jpg" class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #8e44ad;" alt="Michaël">
+                <Image src={michaelImg} width={300} class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #8e44ad;" alt="Michaël" />
               </div>
               <h3 class="h4 fw-bold">Michaël</h3>
               <p class="text-primary fw-bold">Fondateur & Formateur</p>
@@ -33,7 +37,7 @@ import Master from '../layouts/Master.astro';
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="card member-card h-100 border-0 shadow-sm text-center p-4">
               <div class="mb-3">
-                <img src="/assets/img/team/david-vandenbosch.jpg" class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #6f42c1;" alt="David Vandenbosch">
+                <Image src={davidImg} class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #6f42c1;" alt="David Vandenbosch" />
               </div>
               <h3 class="h4 fw-bold">David Vandenbosch</h3>
               <p class="text-primary fw-bold">Psychologue Clinicien</p>
@@ -47,7 +51,7 @@ import Master from '../layouts/Master.astro';
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="card member-card h-100 border-0 shadow-sm text-center p-4">
               <div class="mb-3">
-                <img src="/assets/img/team/celine-mahieu.jpg" class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #341f97;" alt="Céline Mahieu">
+                <Image src={celineImg} class="rounded-circle img-fluid shadow-sm" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #341f97;" alt="Céline Mahieu" />
               </div>
               <h3 class="h4 fw-bold">Céline Mahieu</h3>
               <p class="text-primary fw-bold">Psychologue TCC</p>

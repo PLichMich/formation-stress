@@ -1,3 +1,10 @@
+---
+import { Image } from 'astro:assets';
+import blog1Img from '../../assets/img/blog/blog-1.jpg';
+import blog2Img from '../../assets/img/blog/blog-2.jpg';
+import blog3Img from '../../assets/img/blog/blog-3.jpg';
+import blog4Img from '../../assets/img/blog/blog-4.jpg';
+---
     <section id="recent-posts" class="recent-posts section">
 
       <!-- Section Title -->
@@ -12,7 +19,7 @@
 
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="post-box">
-              <div class="post-img"><img src="assets/img/blog/blog-1.jpg" class="img-fluid" alt=""></div>
+              <div class="post-img"><Image src={blog1Img} class="img-fluid" alt="Article de blog 1" /></div>
               <div class="meta">
                 <span class="post-date">Tue, December 12</span>
                 <span class="post-author"> / Julia Parker</span>
@@ -25,7 +32,7 @@
 
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
             <div class="post-box">
-              <div class="post-img"><img src="assets/img/blog/blog-2.jpg" class="img-fluid" alt=""></div>
+              <div class="post-img"><Image src={blog2Img} class="img-fluid" alt="Article de blog 2" /></div>
               <div class="meta">
                 <span class="post-date">Fri, September 05</span>
                 <span class="post-author"> / Mario Douglas</span>
@@ -38,7 +45,7 @@
 
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="600">
             <div class="post-box">
-              <div class="post-img"><img src="assets/img/blog/blog-3.jpg" class="img-fluid" alt=""></div>
+              <div class="post-img"><Image src={blog3Img} class="img-fluid" alt="Article de blog 3" /></div>
               <div class="meta">
                 <span class="post-date">Tue, July 27</span>
                 <span class="post-author"> / Lisa Hunter</span>
@@ -51,7 +58,7 @@
 
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="600">
             <div class="post-box">
-              <div class="post-img"><img src="assets/img/blog/blog-4.jpg" class="img-fluid" alt=""></div>
+              <div class="post-img"><Image src={blog4Img} class="img-fluid" alt="Article de blog 4" /></div>
               <div class="meta">
                 <span class="post-date">Tue, Sep 16</span>
                 <span class="post-author"> / Mario Douglas</span>

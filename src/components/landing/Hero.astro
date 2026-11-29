@@ -1,9 +1,11 @@
 ---
 /* src/components/Hero.astro */
+import { Image } from 'astro:assets';
+import heroBgFriendsImg from '../../assets/img/hero-bg-friends.png';
 ---
 <section id="hero" class="hero section dark-background">
 
-  <img src="/assets/img/hero-bg-friends.png" alt="Fond gestion du stress" data-aos="fade-in" class="hero-bg">
+  <Image src={heroBgFriendsImg} alt="Fond gestion du stress" data-aos="fade-in" class="hero-bg" loading="eager" fetchpriority="high" />
 
   <div class="container">
     <div class="row">

@@ -1,10 +1,16 @@
 ---
 import Master from '../layouts/Master.astro';
+import { getImage } from 'astro:assets';
+import contactTitleBgImg from '../assets/img/pawel-czerwinski--contact-unsplash.jpg';
+import contactSectionBgImg from '../assets/img/contact-bg.png';
+
+const optimizedContactTitleBg = await getImage({ src: contactTitleBgImg });
+const optimizedContactSectionBg = await getImage({ src: contactSectionBgImg });
 ---
 
 <Master title="Contact | StressAction" bodyClass="contact-page">
 
-  <div class="page-title dark-background" data-aos="fade" style="background-image: url(/assets/img/pawel-czerwinski--contact-unsplash.jpg);">
+  <div class="page-title dark-background" data-aos="fade" style={`background-image: url(${optimizedContactTitleBg.src});`}>
     <div class="container">
       <h1>Contact</h1>
       <nav class="breadcrumbs">
@@ -16,7 +22,7 @@ import Master from '../layouts/Master.astro';
     </div>
   </div>
 
-  <section id="contact" class="contact section">
+  <section id="contact" class="contact section" style={`background-image: url(${optimizedContactSectionBg.src});`}>
     <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
       <div class="row gy-4">
 

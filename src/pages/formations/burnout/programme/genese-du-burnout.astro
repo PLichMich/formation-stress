@@ -1,6 +1,7 @@
 ---
 import Master from '../../../../layouts/Master.astro';
 import ShareButtons from '../../../../components/ShareButtons.astro';
+import heroBurnoutImg from '../../../../assets/img/hero-formation-burnout.jpg';
 
 const currentUrl = Astro.url.href;
 
@@ -27,7 +28,7 @@ const pointsCles = [
 <Master 
   title="Module 1 : Genèse, symptômes et idées reçues sur le Burnout | StressAction"
   description="Démystifiez le burnout grâce à la physiologie et aux TCC : courbe de Selye, syndrome d'adaptation, effet grenouille et différenciation clinique."
-  image="/assets/img/hero-formation-burnout.jpg"
+  image={heroBurnoutImg.src}
 >
   <main class="main">
 

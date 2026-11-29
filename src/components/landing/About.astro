@@ -1,5 +1,7 @@
 ---
 // src/components/landing/About.astro
+import { Image } from 'astro:assets';
+import teamBuildingImg from '../../assets/img/kenny-eliason-teambuilding-unsplash.jpg';
 ---
 <section id="about" class="about section py-5">
   <div class="container">
@@ -34,8 +36,9 @@
 
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
         <div class="position-relative ps-lg-5">
-          <img 
-            src="/assets/img/kenny-eliason-teambuilding-unsplash.jpg" 
+          <Image 
+            src={teamBuildingImg} 
+            width={900}
             alt="David Vandenbosch et Michaël Plichart" 
             class="img-fluid rounded-4 shadow-lg"
           />
