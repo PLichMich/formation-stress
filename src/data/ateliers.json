@@ -1,0 +1,50 @@
+[
+  {
+    "id": "burnout",
+    "titre": "Réellement comprendre le burnout et reconstruire son équilibre",
+    "courteDescription": "Un parcours structuré en 5 séances basé sur les TCC pour appréhender l'épuisement professionnel dans toute sa complexité, sortir de la culpabilité, apprivoiser le lâcher-prise et rebâtir des frontières saines et durables.",
+    "statutBadge": "Prochain cycle : Décembre 2026",
+    "couleurBadge": "success",
+    "lienDetails": "/formations/burnout",
+    "idModale": "Comprendre et surmonter le Burnout",
+    "texteBoutonModale": "Demander mon inscription",
+    "animateurs": [
+      "michael-plichart",
+      "alexandre-dulongpont"
+    ],
+    "enCours": false,
+    "badgeAccueil": "DISPONIBLE",
+    "couleurBadgeAccueil": "bg-success",
+    "titreAccueil": "Surmonter le Burnout",
+    "sousTitreAccueil": "Animé par M. Plichart & A. Dulong-Pont",
+    "prochainCycle": "Prochain cycle : Décembre 2026",
+    "datesAgenda": "Jeudis 3/12, 17/12, 07/01, 14/01, 21/01<br>De 9h00 à 11h00",
+    "lieu": "📍 Centre Les Oranges (Binche)",
+    "boutonAccueilClass": "btn-dark",
+    "texteBoutonAccueil": "Demander mon inscription"
+  },
+  {
+    "id": "comprendre-le-stress",
+    "titre": "Comprendre le stress et ses obstacles au changement par les TCC",
+    "courteDescription": "Cette formation intensive de 5 sessions vous propose de décoder les mécanismes du stress sous un angle scientifique et humain. En combinant la physiologie et la psychologie cognitive, nous identifions ensemble ce qui bloque votre changement.",
+    "statutBadge": "Prochain cycle : Printemps 2027",
+    "couleurBadge": "secondary",
+    "lienDetails": "/formations/comprendre-le-stress",
+    "idModale": "Mieux comprendre le Stress",
+    "texteBoutonModale": "Rejoindre la liste d'attente",
+    "animateurs": [
+      "michael-plichart",
+      "celine-mahieu"
+    ],
+    "enCours": true,
+    "badgeAccueil": "EN COURS",
+    "couleurBadgeAccueil": "bg-secondary",
+    "titreAccueil": "Comprendre le Stress",
+    "sousTitreAccueil": "Programme TCC en 5 modules",
+    "prochainCycle": "Prochain départ : Printemps 2027",
+    "datesAgenda": "Dates à confirmer",
+    "lieu": "",
+    "boutonAccueilClass": "btn-outline-secondary",
+    "texteBoutonAccueil": "Rejoindre la liste d'attente"
+  }
+]

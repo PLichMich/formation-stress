@@ -1,0 +1,30 @@
+[
+  {
+    "id": "michael-plichart",
+    "nom": "Michaël Plichart",
+    "role": "Psychologue & Formateur",
+    "image": "michael-plichart.jpg",
+    "lien": "/equipe/michael-plichart"
+  },
+  {
+    "id": "celine-mahieu",
+    "nom": "Céline Mahieu",
+    "role": "Psychothérapeute TCC",
+    "image": "celine-mahieu.jpg",
+    "lien": "/equipe/celine-mahieu"
+  },
+  {
+    "id": "david-vandenbosch",
+    "nom": "David Vandenbosch",
+    "role": "Psychologue Clinicien",
+    "image": "david-vandenbosch.jpg",
+    "lien": "/equipe/david-vandenbosch"
+  },
+  {
+    "id": "alexandre-dulongpont",
+    "nom": "Alexandre Dulongpont",
+    "role": "Psychologue clinicien",
+    "image": "alexandre-dulongpont.jpg",
+    "lien": ""
+  }
+]
