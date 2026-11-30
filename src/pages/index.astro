@@ -41,7 +41,11 @@ const description = "Ateliers de gestion du stress et du burnout par des psychol
             <div class="card h-100 shadow-sm border-0 rounded-4 position-relative overflow-hidden">
               <span class="position-absolute top-0 end-0 bg-success text-white px-3 py-1 fw-bold" style="font-size: 0.75rem; border-bottom-left-radius: 8px;">DISPONIBLE</span>
               <div class="card-body p-4 d-flex flex-column">
-                <h3 class="h5 fw-bold text-dark mt-2">Surmonter le Burnout</h3>
+                <h3 class="h5 fw-bold text-dark mt-2">
+                  <a href="/formations/burnout" class="text-dark text-decoration-none stretched-link">
+                    Surmonter le Burnout
+                  </a>
+                </h3>
                 <p class="text-muted small fw-medium mb-4">Animé par M. Plichart & A. Dulong-Pont</p>
                 
                 <div class="mb-4">
@@ -56,12 +60,12 @@ const description = "Ateliers de gestion du stress et du burnout par des psychol
                 <!-- Bouton (à lier à la modale) -->
                 <button
                   type="button"
-                  class="btn btn-dark w-100 fw-bold mt-auto rounded-3"
+                  class="btn btn-dark w-100 fw-bold mt-auto rounded-3 position-relative z-3"
                   data-bs-toggle="modal"
                   data-bs-target="#waitlistModal"
                   data-formation="Comprendre et surmonter le Burnout"
                 >
-                  M'inscrire à ce cycle
+                  Demander mon inscription
                 </button>
               </div>
             </div>
@@ -72,7 +76,11 @@ const description = "Ateliers de gestion du stress et du burnout par des psychol
             <div class="card h-100 shadow-sm border border-light rounded-4 position-relative overflow-hidden bg-white opacity-75">
               <span class="position-absolute top-0 end-0 bg-secondary text-white px-3 py-1 fw-bold" style="font-size: 0.75rem; border-bottom-left-radius: 8px;">EN COURS</span>
               <div class="card-body p-4 d-flex flex-column">
-                <h3 class="h5 fw-bold text-dark mt-2">Comprendre le Stress</h3>
+                <h3 class="h5 fw-bold text-dark mt-2">
+                  <a href="/formations/comprendre-le-stress" class="text-dark text-decoration-none stretched-link">
+                    Comprendre le Stress
+                  </a>
+                </h3>
                 <p class="text-muted small fw-medium mb-4">Programme TCC en 5 modules</p>
                 
                 <div class="mb-4">
@@ -84,7 +92,7 @@ const description = "Ateliers de gestion du stress et du burnout par des psychol
                 <!-- Bouton (à lier à la modale) -->
                 <button
                   type="button"
-                  class="btn btn-outline-secondary w-100 fw-bold mt-auto rounded-3"
+                  class="btn btn-outline-secondary w-100 fw-bold mt-auto rounded-3 position-relative z-3"
                   data-bs-toggle="modal"
                   data-bs-target="#waitlistModal"
                   data-formation="Mieux comprendre le Stress"
