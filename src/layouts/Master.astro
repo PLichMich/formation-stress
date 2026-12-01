@@ -10,18 +10,21 @@ interface Props {
   description?: string;
   image?: string | { src: string };
   bodyClass?: string;
+  noindex?: boolean;
 }
 
 const { 
   title = "StressAction | Ateliers de psychologie TCC à Binche (Burnout & Stress)", 
   description = "Ateliers collectifs de gestion du stress et du burnout par des psychologues TCC à Binche, près de La Louvière. Parcours éligibles au remboursement INAMI / PsyHainaut.", 
-  image = defaultOgImage.src 
+  image = defaultOgImage.src,
+  noindex = false
 } = Astro.props;
 ---
 
 <html lang="fr">
 <head>
   <BaseHead title={title} description={description} image={image} />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S2P4XLHLP2"></script>
   <script is:inline>
