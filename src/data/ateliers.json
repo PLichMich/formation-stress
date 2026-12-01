@@ -6,6 +6,7 @@
     "statutBadge": "Prochain cycle : Décembre 2026",
     "couleurBadge": "success",
     "lienDetails": "/formations/burnout",
+    "lienPdf": "/docs/fiche-burnout.pdf",
     "idModale": "Comprendre et surmonter le Burnout",
     "texteBoutonModale": "Demander mon inscription",
     "animateurs": [
@@ -30,6 +31,7 @@
     "statutBadge": "Prochain cycle : Printemps 2027",
     "couleurBadge": "secondary",
     "lienDetails": "/formations/comprendre-le-stress",
+    "lienPdf": "/docs/fiche-stress.pdf",
     "idModale": "Mieux comprendre le Stress",
     "texteBoutonModale": "Rejoindre la liste d'attente",
     "animateurs": [
