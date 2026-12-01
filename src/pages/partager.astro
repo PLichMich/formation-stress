@@ -51,6 +51,22 @@ const description = "Professionnels de la santé ou proches : laissez le patient
 
                   <div class="mt-auto w-100">
                     <a
+                      href={targetUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-secondary w-100 mb-2"
+                    >
+                      <i class="bi bi-info-circle me-2"></i> Voir les détails de l'atelier
+                    </a>
+
+                    <a
+                      href={`mailto:?subject=${encodeURIComponent(atelier.mailSujet)}&body=${encodeURIComponent(atelier.mailCorps)}`}
+                      class="btn btn-outline-secondary w-100 mb-2"
+                    >
+                      <i class="bi bi-envelope me-2"></i> Envoyer à mon patient par e-mail
+                    </a>
+
+                    <a
                       href={qrCodeUrl}
                       target="_blank"
                       rel="noopener noreferrer"

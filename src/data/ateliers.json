@@ -22,7 +22,9 @@
     "datesAgenda": "Jeudis 3/12, 17/12, 07/01, 14/01, 21/01<br>De 9h00 à 11h00",
     "lieu": "📍 Centre Les Oranges (Binche)",
     "boutonAccueilClass": "btn-dark",
-    "texteBoutonAccueil": "Demander mon inscription"
+    "texteBoutonAccueil": "Demander mon inscription",
+    "mailSujet": "Votre documentation : Atelier TCC - Surmonter le Burnout",
+    "mailCorps": "Bonjour,\n\nSuite à notre consultation, voici le lien vers le programme thérapeutique TCC dont nous avons parlé (Centre Les Oranges, Binche).\n\nToutes les informations pratiques (tarif INAMI, approche) et le formulaire d'inscription se trouvent sur cette page :\nhttps://www.stressaction.be/formations/burnout\n\nPrenez soin de vous,"
   },
   {
     "id": "comprendre-le-stress",
@@ -47,6 +49,8 @@
     "datesAgenda": "Dates à confirmer",
     "lieu": "",
     "boutonAccueilClass": "btn-outline-secondary",
-    "texteBoutonAccueil": "Rejoindre la liste d'attente"
+    "texteBoutonAccueil": "Rejoindre la liste d'attente",
+    "mailSujet": "Votre documentation : Atelier TCC - Comprendre le Stress",
+    "mailCorps": "Bonjour,\n\nSuite à notre consultation, voici le lien vers le programme thérapeutique TCC dont nous avons parlé (Centre Les Oranges, Binche).\n\nToutes les informations pratiques (tarif INAMI, approche) et le formulaire d'inscription se trouvent sur cette page :\nhttps://www.stressaction.be/formations/comprendre-le-stress\n\nPrenez soin de vous,"
   }
 ]
