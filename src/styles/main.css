@@ -540,6 +540,11 @@ h6 {
   margin-bottom: 5px;
 }
 
+.footer .footer-contact p a,
+.footer .credits a {
+  text-decoration: underline;
+}
+
 .footer .copyright {
   border-top: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
   margin-top: 25px;
@@ -732,7 +737,7 @@ section,
 .hero:before {
   position: absolute;
   content: "";
-  background: color-mix(in srgb, var(--background-color), transparent 40%);
+  background: color-mix(in srgb, var(--background-color), transparent 25%);
   inset: 0;
   z-index: 2;
 }
@@ -760,7 +765,7 @@ section,
 }
 
 .hero blockquote {
-  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  color: #ffffff;
   padding-left: 20px;
   border-left: 2px solid var(--accent-color);
   margin: 40px 0;

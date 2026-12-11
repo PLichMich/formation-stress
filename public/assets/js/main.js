@@ -10,17 +10,45 @@
   "use strict";
 
   /**
-   * Apply .scrolled class to the body as the page is scrolled down
+   * Apply .scrolled class to the body and .active to scroll-top button
+   * without interleaved DOM reads/writes (avoids forced reflows)
    */
-  function toggleScrolled() {
-    const selectBody = document.querySelector('body');
-    const selectHeader = document.querySelector('#header');
-    if (!selectHeader.classList.contains('scroll-up-sticky') && !selectHeader.classList.contains('sticky-top') && !selectHeader.classList.contains('fixed-top')) return;
-    window.scrollY > 100 ? selectBody.classList.add('scrolled') : selectBody.classList.remove('scrolled');
+  const selectBody = document.body;
+  const selectHeader = document.querySelector('#header');
+  const scrollTop = document.querySelector('.scroll-top');
+  const hasStickyHeader = Boolean(
+    selectHeader &&
+      (selectHeader.classList.contains('scroll-up-sticky') ||
+        selectHeader.classList.contains('sticky-top') ||
+        selectHeader.classList.contains('fixed-top'))
+  );
+
+  let lastScrolledState = null;
+  let scrollTicking = false;
+
+  function updateScrollState() {
+    scrollTicking = false;
+    const isScrolled = window.scrollY > 100;
+    if (isScrolled === lastScrolledState) return;
+    lastScrolledState = isScrolled;
+
+    if (hasStickyHeader) {
+      selectBody.classList.toggle('scrolled', isScrolled);
+    }
+    if (scrollTop) {
+      scrollTop.classList.toggle('active', isScrolled);
+    }
   }
 
-  document.addEventListener('scroll', toggleScrolled);
-  window.addEventListener('load', toggleScrolled);
+  function onScroll() {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      window.requestAnimationFrame(updateScrollState);
+    }
+  }
+
+  document.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('load', onScroll, { passive: true });
 
   /**
    * Mobile nav toggle
@@ -59,25 +87,17 @@
   });
 
   /**
-   * Scroll top button
+   * Scroll top button click handler
    */
-  let scrollTop = document.querySelector('.scroll-top');
-
-  function toggleScrollTop() {
-    if (scrollTop) {
-      window.scrollY > 100 ? scrollTop.classList.add('active') : scrollTop.classList.remove('active');
-    }
-  }
-  scrollTop.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
+  if (scrollTop) {
+    scrollTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
     });
-  });
-
-  window.addEventListener('load', toggleScrollTop);
-  document.addEventListener('scroll', toggleScrollTop);
+  }
 
   /**
    * Animation on scroll function and init
