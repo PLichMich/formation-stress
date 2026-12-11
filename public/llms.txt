@@ -1,0 +1,45 @@
+# StressAction
+
+> Ateliers collectifs de psychologie TCC (Thérapies Cognitives et Comportementales) dédiés à la gestion du stress et à la prévention du burnout à Binche (région de La Louvière, Hainaut, Belgique). Parcours structurés en 5 modules animés par des psychologues cliniciens, éligibles au remboursement via le réseau Mosaïque / INAMI.
+
+## Présentation
+
+StressAction propose des groupes thérapeutiques psycho-éducatifs fondés sur les preuves scientifiques (TCC, neurosciences, psycho-physiologie, thérapie ACT et pleine conscience). Les ateliers se déroulent en petits groupes dans un cadre sécurisant et confidentiel, sans obligation de dévoilement personnel : l'objectif est de comprendre les mécanismes biologiques et psychologiques du stress et de l'épuisement pour acquérir des outils concrets et durables.
+
+## Ateliers de psychologie TCC
+
+- [Comprendre et surmonter le Burnout](https://www.stressaction.be/formations/burnout) : Parcours structuré en 5 modules pour désamorcer l'épuisement professionnel, stopper les ruminations, apprivoiser le lâcher-prise, apaiser le système nerveux et sécuriser la reprise professionnelle. Prochain cycle : Décembre 2026 (jeudis 3/12, 17/12, 07/01, 14/01 et 21/01, de 9h00 à 11h00).
+- [Mieux comprendre le Stress](https://www.stressaction.be/formations/comprendre-le-stress) : Programme intensif en 5 modules pour décoder les mécanismes biologiques et cognitifs du stress, identifier les freins au changement et retrouver son autonomie émotionnelle par la TCC. Prochain départ : Printemps 2027.
+- [Catalogue complet des ateliers](https://www.stressaction.be/formations) : Vue d'ensemble des parcours disponibles et en préparation (TAG, TOC).
+
+## Remboursement Réseau Mosaïque / INAMI
+
+Les ateliers collectifs StressAction sont éligibles au remboursement dans le cadre de la convention des soins psychologiques de première ligne (INAMI / Réseau Mosaïque — PsyHainaut). Plus d'informations sur le partenaire : [Réseau Mosaïque](https://www.reseaumosaique.be/).
+
+## L'Équipe d'intervenants
+
+- [Michaël Plichart](https://www.stressaction.be/equipe/michael-plichart) : Psychologue TCC, spécialiste de la physiologie du stress et fondateur de StressAction.
+- [Céline Mahieu](https://www.stressaction.be/equipe/celine-mahieu) : Psychologue clinicienne spécialisée en TCC, gestion des émotions, douleur et burnout au Centre Les Oranges.
+- [David Vandenbosch](https://www.stressaction.be/equipe/david-vandenbosch) : Psychologue clinicien, auteur et formateur international en thérapie ACT et pleine conscience (MBSR).
+- **Alexandre Dulongpont** : Psychologue clinicien, co-animateur du cycle Burnout.
+- [Découvrir toute l'équipe](https://www.stressaction.be/professionnels)
+
+## Coordonnées & Lieu
+
+- **Cabinet d'accueil** : [Centre Thérapeutique Les Oranges](https://www.centrelesoranges.be/)
+- **Adresse** : Rue Joseph Wauters 191, 7134 Peronnes-Lez-Binche, Belgique
+- **Zone desservie** : Binche, La Louvière, Hainaut
+- **Téléphone** : +32 486 26 19 79
+- **Email** : michael.plichart@gmail.com
+
+## Liens principaux
+
+- [Accueil](https://www.stressaction.be/)
+- [Nos Ateliers & Formations](https://www.stressaction.be/formations)
+- [Atelier Burnout](https://www.stressaction.be/formations/burnout)
+- [Atelier Comprendre le Stress](https://www.stressaction.be/formations/comprendre-le-stress)
+- [L'Équipe & Professionnels](https://www.stressaction.be/professionnels)
+- [Espace Médecins & Partage (QR Codes)](https://www.stressaction.be/partager)
+- [Blog](https://www.stressaction.be/blog)
+- [Contact](https://www.stressaction.be/contact)
+- [Sitemap XML](https://www.stressaction.be/sitemap-index.xml)
