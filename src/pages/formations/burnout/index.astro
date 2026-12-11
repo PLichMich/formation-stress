@@ -4,6 +4,7 @@ import ShareButtons from '../../../components/ShareButtons.astro';
 import WaitlistModal from '../../../components/WaitlistModal.astro';
 import { Image } from 'astro:assets';
 import heroBurnoutImg from '../../../assets/img/hero-formation-burnout.jpg';
+import { burnoutCourseSchema, burnoutEventSchema } from '../../../data/structuredData';
 
 const objectifs = [
   "Comprendre la genèse physiologique et psychologique du burn-out (Courbe de Selye, amygdale)",
@@ -57,6 +58,7 @@ const description = "Parcours de 5 ateliers TCC pour comprendre et surmonter le 
   title={title} 
   description={description} 
   image={heroBurnoutImg.src}
+  structuredData={[burnoutCourseSchema, burnoutEventSchema]}
 >
   <main class="main">
 

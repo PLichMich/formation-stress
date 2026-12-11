@@ -9,12 +9,13 @@ import TeamPreview from '../components/landing/TeamPreview.astro';
 import CallToAction from '../components/landing/CallToAction.astro'; 
 import WaitlistModal from '../components/WaitlistModal.astro';
 import ateliers from '../data/ateliers.json';
+import { burnoutCourseSchema, burnoutEventSchema } from '../data/structuredData';
 
 const title = "StressAction | Ateliers de psychologie TCC à Binche (Burnout & Stress)";
 const description = "Ateliers de gestion du stress et du burnout par des psychologues TCC à Binche (région de La Louvière). Parcours en 5 modules éligibles au remboursement INAMI.";
 ---
 
-<Master title={title} description={description}>
+<Master title={title} description={description} structuredData={[burnoutCourseSchema, burnoutEventSchema]}>
   
   <main class="main">
 

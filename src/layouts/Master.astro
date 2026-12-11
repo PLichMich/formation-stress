@@ -4,6 +4,7 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import BaseHead from '../components/BaseHead.astro';
 import defaultOgImage from '../assets/img/hero-formation-comprendre.png';
+import { organizationSchema } from '../data/structuredData';
 
 interface Props {
   title?: string;
@@ -11,6 +12,7 @@ interface Props {
   image?: string | { src: string };
   bodyClass?: string;
   noindex?: boolean;
+  structuredData?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const { 
@@ -18,14 +20,25 @@ const {
   description = "Ateliers collectifs de gestion du stress et du burnout par des psychologues TCC à Binche, près de La Louvière. Parcours éligibles au remboursement INAMI / PsyHainaut.", 
   image = defaultOgImage.src,
   bodyClass = "index-page",
-  noindex = false
+  noindex = false,
+  structuredData
 } = Astro.props;
+
+const extraSchemas = structuredData
+  ? Array.isArray(structuredData)
+    ? structuredData
+    : [structuredData]
+  : [];
 ---
 
 <html lang="fr">
 <head>
   <BaseHead title={title} description={description} image={image} />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
+  <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
+  {extraSchemas.map((schema) => (
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  ))}
 
   <script type="text/partytown" async src="https://www.googletagmanager.com/gtag/js?id=G-S2P4XLHLP2"></script>
   <script type="text/partytown">
