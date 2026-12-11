@@ -1,6 +1,9 @@
 ---
+import equipe from '../data/equipe.json';
+
 const pathname = new URL(Astro.url).pathname;
 const currentPath = pathname.replace(/\/$/, "") || "/";
+const membresAvecLien = equipe.filter((membre) => membre.lien && membre.lien.trim() !== "");
 ---
 
 <header id="header" class="header d-flex align-items-center fixed-top">
@@ -35,9 +38,9 @@ const currentPath = pathname.replace(/\/$/, "") || "/";
           <ul>
             <li><a href="/professionnels">Tous les experts</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a href="/equipe/michael">Michaël Plichart</a></li>
-            <li><a href="/equipe/david-vandenbosch">David Vandenbosch</a></li>
-            <li><a href="/equipe/celine-mahieu">Céline Mahieu</a></li>
+            {membresAvecLien.map((membre) => (
+              <li><a href={membre.lien} class={currentPath === membre.lien ? 'active' : ''}>{membre.nom}</a></li>
+            ))}
           </ul>
         </li>
 

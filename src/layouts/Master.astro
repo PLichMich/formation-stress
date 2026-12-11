@@ -17,6 +17,7 @@ const {
   title = "StressAction | Ateliers de psychologie TCC à Binche (Burnout & Stress)", 
   description = "Ateliers collectifs de gestion du stress et du burnout par des psychologues TCC à Binche, près de La Louvière. Parcours éligibles au remboursement INAMI / PsyHainaut.", 
   image = defaultOgImage.src,
+  bodyClass = "index-page",
   noindex = false
 } = Astro.props;
 ---
@@ -26,8 +27,8 @@ const {
   <BaseHead title={title} description={description} image={image} />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S2P4XLHLP2"></script>
-  <script is:inline>
+  <script type="text/partytown" async src="https://www.googletagmanager.com/gtag/js?id=G-S2P4XLHLP2"></script>
+  <script type="text/partytown">
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
@@ -36,7 +37,7 @@ const {
   </script>
 </head>
 
-<body class="index-page">
+<body class={bodyClass}>
     
 <Navbar /> 
 <main class="main">
@@ -45,8 +46,6 @@ const {
 
 <Footer /> 
 <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<div id="preloader"></div>
 
 <script is:inline src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script is:inline src="/assets/vendor/aos/aos.js"></script>
